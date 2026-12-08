@@ -1,0 +1,10 @@
+name = "jsp985"
+defaultTargets = ["JSP985"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "JSP985"
